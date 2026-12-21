@@ -12,7 +12,14 @@
 ![](https://streak-stats.demolab.com/?user=aimanhakimie&theme=radical&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=aimanhakimie&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
+## 🎓 Certifications
+- [IBM Data Analyst Professional Certificate](https://github.com/aimanhakimie/certificate/blob/d752519032c24d5d09a68179af25b3eaa7bbda1c/IBM%20Data%20Analyst%20Professional%20Certificate.pdf)
+- [PL-300 Microsoft Power BI](https://github.com/aimanhakimie/certificate/blob/d752519032c24d5d09a68179af25b3eaa7bbda1c/PL-300%20Microsoft%20PowerBI.pdf)
+- [Microsoft Power BI Certificate](https://github.com/aimanhakimie/certificate/blob/d752519032c24d5d09a68179af25b3eaa7bbda1c/Microsoft%20PowerBI.pdf)
+
+
 ### ✍️ Random Dev Quote
+
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
